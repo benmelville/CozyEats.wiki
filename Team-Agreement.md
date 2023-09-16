@@ -1,5 +1,7 @@
 When/where/how will we meeting?
 * We will meet twice a week - one in-person meeting in Van Leer C256 and one virtually using Teams for approximately an hour each. 
+* Wednesday: In-person @ 6:30pm
+* Sunday: Virtual @ 2:00pm
 
 How will decisions be made?
 * We'll talk about the decision as a team and will decide with a majority agreement.
