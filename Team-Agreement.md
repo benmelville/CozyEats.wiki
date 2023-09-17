@@ -9,7 +9,7 @@ How will decisions be made?
 Roles and Responsibilities:
 * Ben: set up meetings 
 * Johnny: take meeting notes
-* Rohan: 
+* Rohan: does final check on submissions
 * Jackie: submitting for the group
 
 Tools you will use to organize and communicate with one another:
