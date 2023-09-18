@@ -42,18 +42,20 @@ ______________________________________________________________________________
       * Some form of digital payment
    * Interactions
       * Can communicate with user to meet up somewhere or pick up food
-
-
+_______________________________________
 
 **For each person, update individual notebook - contributions you made for each sprint, each person must interview 3 people**
 
 **Questions related to home cooked-food and accessibility to purchase that**
 
 **Ben**
-**Solution Approach: Facebook Platform + Three Use Cases + Learning Prototype + Three Interviews + Slides**
+* **Solution Approach: Facebook Platform + Three Use Cases + Learning Prototype + Three Interviews + Slides**
+
 **Jackie**
-**Problem Overview & Competitive Analysis + Learning Prototype Plans + Biggest Concerns + Three Interviews + Slides + submitting it**
-**Johnny **
-**Solution Approach: Digital Platform + Three Use Cases + Learning Prototype + Three Interviews + Slides**
+* **Problem Overview & Competitive Analysis + Learning Prototype Plans + Biggest Concerns + Three Interviews + Slides + submitting it**
+
+**Johnny**
+* **Solution Approach: Digital Platform + Three Use Cases + Learning Prototype + Three Interviews + Slides**
+
 **Rohan**
-**Solution Approach: Food Stand/Truck + Three Use Cases + Learning Prototype + Three Views + Slides**
+* **Solution Approach: Food Stand/Truck + Three Use Cases + Learning Prototype + Three Views + Slides**
