@@ -1,3 +1,5 @@
+# Sprint 1
+## Meeting 1 (Sep.16)
 Some initial ideas involve things related to academics and profession
 
 Ex. BSMS
@@ -59,3 +61,8 @@ _______________________________________
 
 **Rohan**
 * **Solution Approach: Food Stand/Truck + Three Use Cases + Learning Prototype + Three Views + Slides**
+
+# Sprint 2
+# Sprint 3
+# Sprint 4
+# Sprint 5
