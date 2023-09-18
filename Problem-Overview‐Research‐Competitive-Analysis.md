@@ -203,6 +203,23 @@ Mentioned application would be a good way to reduce the waste of school lunches 
 * Setting the same for corporate events would quickly help you get users and vendors on the platform.
 * Try expanding to locations beyond just urban areas and see if suburban home-cooks can also dabble in making food for others.
 
+## Conclusion
+### Competitor Shortcomings:
+* All restaurants/fast food (no homemade meals)
+* Too expensive (fees)
+* Meal kits are not convenient
+* Apps like Too Good To Go are only available in big cities
+### Interview Highlights:
+* Sell leftover ingredients too?
+* Work with schools/colleges?
+* No organized source of sellers
+* Account for food allergies
+* Food quality/health concerns
+* Rating review system
+* Too busy to cook food
+* There is public interest to trying people’s homemade food
+* Order ahead of time
+
 
 # Sprint 2
 # Sprint 3
