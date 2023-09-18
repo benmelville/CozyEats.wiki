@@ -17,6 +17,7 @@ The Home cook will post a meal on Facebook Marketplace which will be pulled into
 5.	Post the meal on Facebook Marketplace.
 6.	Wait for notification of someone purchasing the meal.
 
+***
 
 ### Customer looking for meals
 
