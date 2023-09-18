@@ -61,10 +61,10 @@ The customer will log in to the app we would create, order a meal and after the 
 
 ### Home cook posting sale information
 
-***Actors:*** Home Cook
+### Actors: Home Cook
 
 ***Description:***
-The home cook will create a post highlighting an upcoming post, adding pictures of the dishes going for sale.
 
+The home cook will create a post highlighting an upcoming post, adding pictures of the dishes going for sale.
 
 
