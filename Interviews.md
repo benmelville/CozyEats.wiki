@@ -152,3 +152,19 @@ Mentioned application would be a good way to reduce the waste of school lunches 
 * Many online forums and chat groups exist to discuss these, how do we compete with them?
 * If there is a type of food very popular in an area, many small vendors may try to address that market which is great for tourists but not for locals. Mentions like barbeque in Austin and soul food in Atlanta.
 
+**Man in late 20s, DFW area**
+* Loves to eat out and get food from small-scale vendors as they are usually more passionate in their craft.
+* Always on the lookout for new things popping up near him and tries any new restaurant.
+* Says that there are many established online forums and networks that he trusts to explore places and such an app might face competition.
+* Would be able to create a userbase with such a niche product (only home-cooks/ small-scale carts/trucks/stalls)?
+* Is there any regulations put in place to ensure that the vendor does not abuse the system, like refusing service after accepting payment? * * What rights and protections would a customer have?
+* Do we do any background checks on the vendors before advertising them?
+* Preordering from such carts/stalls would meet a heavily untapped market.
+* Has tried food in many places and many such small stalls that sell good food quickly catch traction and switch to places like door dash. So, how do you keep vendors?
+* A review system would set us apart from most forums.
+* Loves the idea of finding such food events occurring nearby and is the perfect audience for it.
+* Mentions that spouse does not care about food so much and for them, they would rather cook something simple at home than experiment almost daily with small vendors. How do we grab that market?
+* Would love the idea of taking friends and going to events with food trucks to spend time as everyone will be able to get some kind of food they like.
+* Setting the same for corporate events would quickly help you get users and vendors on the platform.
+* Try expanding to locations beyond just urban areas and see if suburban home-cooks can also dabble in making food for others.
+
