@@ -109,17 +109,46 @@ Brought up good points about being able to schedule requests ahead of time (mayb
 Gender: M
 Ethnicity: White
 Career: High School Superintendent**
-Cooks occasionally for fun with wife
-Likes to cook American or Italian food
-Usually eats out (sometimes dine-in but most of the time to-go)
-Likes to have food delivered and would be nice to have delivery options on app (Doordash)
-Would like an app that has less fees
-There should be an auto-estimate-price if selling food
-Mentions lots of school lunch food is wasted every day and would be helpful to reduce some of that waste by selling it; typically lots of fruit wasted
-Lives in a rural area, would be interested in trying other people’s food but is concerned there might not be enough users in his town
-Is a little worried about security concerns of meeting people in-person
-Not interested in a career in food industry but would help schools reduce waste
-
+* Cooks occasionally for fun with wife
+* Likes to cook American or Italian food
+* Usually eats out (sometimes dine-in but most of the time to-go)
+* Likes to have food delivered and would be nice to have delivery options on app (Doordash)
+* Would like an app that has less fees
+* There should be an auto-estimate-price if selling food
+* Mentions lots of school lunch food is wasted every day and would be helpful to reduce some of that waste by selling it; typically lots of fruit wasted
+* Lives in a rural area, would be interested in trying other people’s food but is concerned there might not be enough users in his town
+* Is a little worried about security concerns of meeting people in-person
+* Not interested in a career in food industry but would help schools reduce waste
 Mentioned application would be a good way to reduce the waste of school lunches but is concerned about security reasons regarding strangers entering school. Would like the option to have food delivered, especially if fees are a lot less (more profit for seller and delivery driver).
 
+
+**10. Woman in 40s, Suburban California**
+* Distrust in many chain restaurants and fast food.
+* Enjoys cooking at home with family but sometimes struggles to find the time due to work.
+* Wishes that they could find home-cooked meals easier.
+* Biggest concern is that having food cooked in someone else’s home does not automatically make it healthier.
+* Wants more reassurance about whether the food being delivered is actually safe.
+* How do we ensure that people are not just reselling food like Panda Express with increased margins?
+* Would I be able to track my food?
+* Says that once people find a place they like, demand for that place will keep increasing.
+* What would we do if there is a home-cook that gets very popular, and they can’t keep up with the demand.
+* Worries about our margins and how do we make money without affecting the customer or vendor.
+* Would love a pre-ordering option so that pickup becomes much quicker.
+* Any way of checking the hygiene of such stalls/trucks?
+
+**11. Man in early 20s, Urban Georgia**
+* Massive foodie and loves to explore many types of food locations.
+* Always willing to try locations and small-time vendors but never knows where to look.
+* Would love to have an app where he can locate such stalls/trucks.
+* Says that a lot of the time small vendors either have bad food or are “absolutely phenomenal”, so a review system with recurring vendors would be really helpful.
+* Reiterated the hygiene issue since most food vendors can get away with breaking some rules.
+* Really likes the idea of having events where many vendors arrive and put-up stalls.
+* Is there any way of convincing good food trucks to keep making food since many people quit if demand gets really high.
+* How many options are you willing to provide to users and how would we grow a market?
+* Not a lot of people are very willing to try new foods, and this can impede how many users we get.
+* Says that this would be a massive idea in urban areas and asks for this to happen already in Atlanta.
+* Says that he is also willing to travel to places to try new food so having schedules for events would be very helpful.
+* Would like an order-ahead option for such stalls/trucks.
+* Many online forums and chat groups exist to discuss these, how do we compete with them?
+* If there is a type of food very popular in an area, many small vendors may try to address that market which is great for tourists but not for locals. Mentions like barbeque in Austin and soul food in Atlanta.
 
