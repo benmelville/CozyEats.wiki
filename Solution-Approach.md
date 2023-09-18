@@ -1,5 +1,19 @@
 # Sprint 1
 
+## New Digital Platform
+
+### Summary
+
+The first approach that comes to mind when considering the situation at hand is to create an application from the ground up. In this approach, there will be two main users at play, with no hard restriction on what the user can be. Within the application, there will be a group of users that can be defined as "home cooks". This group of users are cooks of varying levels of expertise that are looking to sell food. This group of users would be focused on creating a profile that highlights the various forms of cuisine they specialize in, as well as highlight the availability of them selling food. The other group of users are the application users themselves. This group of users are people who are interested in buying homemade food and are looking for people around their area who are selling dishes that they want to eat. In this approach, users would be able to search dishes they want to have, find information about cooks in the area, and write reviews about the experiences they had with a particular cook and the dishes they have.
+
+### The Pros
+
+The benefiting factors of such an application is that it will create a platform for any cook at any level. Whether it be people who are wanting to sell food that they made but do not want to necessarily create a career out of it, or people who have many years of experience cooking and want to expand their outreach, this application can ensure that it will fulfill the unique needs of the cooks. Additionally, creating a platform dedicated to homecooked meals will expose users to the various amount of talent available nearby, which can lead to further support of the local community. The application can also fill a void for any type of cuisine that may be not available in a restaurant format or a food truck format.
+
+### The Cons
+
+Potential limitations of creating such an application is that there exists an underlying worry of trust from cooks in the platform, as it may be difficult to verify that the cooks on the platform all have the ability to create safe, edible content. Additionally, there could be concerns of privacy as the application needs to know the location of the cook to some extent to display them to the user. Another limitation of the success of the application would be the amount of home cooks and users in any given area, as a small user base and small pool of cooks to choose form would not be ideal for growth for both the cook and the platform.
+
 ## Facebook Marketplace
 
 
@@ -38,6 +52,7 @@ To tackle the issue in the problem overview, another approach we are considering
 * The success of the application heavily depends on the number of suppliers present to set up their own stall/truck.
 * If there is no location owner willing to provide their location, bigger events that might attract users and suppliers would not be able to set up. 
 * From a business point of view, monetizing the app might be difficult without a large user-base.
+
 
 ***
 # Sprint 2
