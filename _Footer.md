@@ -28,18 +28,37 @@ Woman In Mid-40s, North Georgia
 * Want to have a way to describe her food for those that are curious and for those that may have allergies or certain dislikes
 
 Male from North Carolina 58 years old
-Would the idea work for food that may go to waste and is instead sold to individuals?
-If people make food do they have to have a license to cook
-Grocery stores need to get rid of food by sell by date and is not necessarily bad and a lot of times it goes in the dump.
-College students are going to want their mom and dads cooking
-Could this be integrated with door dash
-Homecook meals students for students
-Would need to have a rating system to see how good the food is
-Would like to have a 5 star rating system
-Are food categorized example (Indian food, deserts, etc.)
-Are there FDA regulations about selling food and inspections related to food.
-How are the regulations around the service
-Have different options such as thai or Chinese
-Can you share a picture of the food to see what they are going to get?
-Must have ingredient list if people are going to have allergies
-Who can cook? Home cooks must be vetted before they are allowed to cook
+* Would the idea work for food that may go to waste and is instead sold to individuals?
+* If people make food do they have to have a license to cook
+* Grocery stores need to get rid of food by sell by date and is not necessarily bad and a lot of times it goes in the dump.
+* College students are going to want their mom and dads cooking
+* Could this be integrated with door dash
+* Homecook meals students for students
+* Would need to have a rating system to see how good the food is
+* Would like to have a 5 star rating system
+* Are food categorized example (Indian food, deserts, etc.)
+* Are there FDA regulations about selling food and inspections related to food.
+* How are the regulations around the service
+* Have different options such as thai or Chinese
+* Can you share a picture of the food to see what they are going to get?
+* Must have ingredient list if people are going to have allergies
+* Who can cook? Home cooks must be vetted before they are allowed to cook
+
+Female from Virginia 60 years old
+* Proximity must be local for hot food
+* How would beverage options work
+* Need travel bags to keep the food war
+* How much is the delivery charge?
+* Recipes included??
+* May contain: allergies that are common
+* Have an option to include how spicy they would like it. What condiments they would like with it (salt, pepper, ketchup)
+* Option to have fresh or frozen and they can preheat it
+* Tracking system to see where the food is in the process.
+* How long it would be to be ready to deliver
+* Order ahead so you can see that the dinner will be ready for 8pm
+* Cutlery and napkins would have to be included
+* Picnic basket so that people could grab a home-cooked picnic basket
+* Charcuterie boards  ?
+* Tailgating baskets for football games?
+* Wine for two (romantic dinner for two) desert and chocolate covered strawberries
+* Delivery to wherever you are. You could be anywhere for example walking in the park
