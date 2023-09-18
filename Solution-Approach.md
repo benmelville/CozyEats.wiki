@@ -22,6 +22,22 @@ This solution is different from any existing solution because there is no platfo
 To tackle the issue in the problem overview, another approach we are considering currently is setting up physical locations where various vendors can provide their dishes and promote their cooking. Such an application would be a place where users can look up stalls and trucks being set up near them and try new or old favorite dishes from a smaller restaurant. Such an approach would be like an online food truck rally; however, we will be creating the mobile application and system to administer such a mart. Our app would create a centralized online location where local restaurants or home cooks can advertise their stall/truck along with the food they are serving there. Overall, this would be a great opportunity for users to learn more about the smaller scale food providers around them while also making it easier for restaurants or mom & pop stores to advertise their store. As supplier stalls and food trucks keep adding their menu and location to our app, users will be able to find new restaurants serving the dishes they love and try the food of smaller businesses. Users will be able to look up stall, truck, or event locations near them, creating a market for smaller food businesses to flourish. Furthermore, this creates a social event where residents of the location can build their community and tourists can explore the culture of the place
 
 ### The Pros
+* Provides a streamlined, simple platform for smaller businesses to advertise themselves.
+* Becomes easier for such smaller scale / niche restaurants to find their market.
+* People new to a city or travelling will find it easy to locate “local” food with such rest.
+* Might soon be able to pivot to an avenue for users to order the same food online.
+* Any events with many local businesses, such as a food truck rally, will get increased awareness and interest.
+* A parking lot owner/park official will be able to register their location for an event if they have free space to accommodate stalls/trucks.
+* Since a stall does not require a prime location for attracting customers, they can set up in a place they can afford and save resources on location.
+
+### The Cons
+
+* Many franchise restaurants with established markets might use this platform to bring attention away from the truly smaller businesses.
+* Without the existence of such small restaurants who have the resources to set up a stall, the platform would be barren.
+* Interested users may not be able to visit such locations always if the user is unavailable to attend the location or there are no stalls/trucks set up near the user. 
+* The success of the application heavily depends on the number of suppliers present to set up their own stall/truck.
+* If there is no location owner willing to provide their location, bigger events that might attract users and suppliers would not be able to set up. 
+* From a business point of view, monetizing the app might be difficult without a large user-base.
 
 ***
 # Sprint 2
