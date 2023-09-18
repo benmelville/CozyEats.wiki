@@ -1,4 +1,4 @@
-Middle Aged Woman, Northern Georgia
+**1. Middle Aged Woman, Northern Georgia**
 * Is a seller herself
 * Sells food through word of mouth or stopping by neighborhoods and showing people the list of food she has
 * Notes that selling food this way has earned good profit
@@ -8,7 +8,7 @@ Middle Aged Woman, Northern Georgia
 * Would like to find a way to have some structure
 * Does not use any type of social media for her products
 
-Man In Late 20’s, North Georgia
+**2. Man In Late 20’s, North Georgia**
 * Frequently buys takeout-food/food not prepared by him
 * Usually buys prepared homemade food when sellers pass by the neighborhood or when the people he follows promote they are selling food on Facebook
 * Does not have a preference between takeout-food and prepared homemade-food in terms of quality
@@ -16,7 +16,7 @@ Man In Late 20’s, North Georgia
 * Mentions that he would like to see a community of some sort of people who cook and sell plates
 * Mentions that they are scattered and it is sometimes difficult to find people who are selling food at any moment in time due to lack of information
 
-Woman In Mid-40s, North Georgia
+**3. Woman In Mid-40s, North Georgia**
 * Is a stay-at-home mom
 * Says that she likes to prepare and sell food from time to time
 * Mentions that she is currently not planning to establish a career out of preparing and selling food
@@ -25,7 +25,7 @@ Woman In Mid-40s, North Georgia
 * States that she wants to have a way to ensure to potential customers that she is a quality cook
 * Want to have a way to describe her food for those that are curious and for those that may have allergies or certain dislikes
 
-Male from North Carolina 58 years old
+**4. Male from North Carolina 58 years old**
 * Would the idea work for food that may go to waste and is instead sold to individuals?
 * If people make food do they have to have a license to cook
 * Grocery stores need to get rid of food by sell by date and is not necessarily bad and a lot of times it goes in the dump.
@@ -42,7 +42,7 @@ Male from North Carolina 58 years old
 * Must have ingredient list if people are going to have allergies
 * Who can cook? Home cooks must be vetted before they are allowed to cook
 
-Female from Virginia 60 years old
+**5. Female from Virginia 60 years old**
 * Proximity must be local for hot food
 * How would beverage options work
 * Need travel bags to keep the food war
@@ -61,7 +61,7 @@ Female from Virginia 60 years old
 * Wine for two (romantic dinner for two) desert and chocolate covered strawberries
 * Delivery to wherever you are. You could be anywhere for example walking in the park
 
-Woman in her 20s pursuing masters degree
+**6. Woman in her 20s pursuing masters degree**
 * does not cook frequently
 * would like to have homemade food if it was an option
 * would prefer to make quick-to-go meals that require little to no cooking such as a sandwich or a bagel
@@ -72,10 +72,11 @@ Woman in her 20s pursuing masters degree
 * eats more home made food when at home and would like to eat more when at school
 * does not have the time to cook nice meals at school
 
+**7. 
 Age: 21
 Gender: M
 Ethnicity: White
-Career: Undergrad Student/Tech
+Career: Undergrad Student/Tech**
 * Cooks a variety of foods/drinks
 * Cooks once a week
 * Does waste some food and would think selling it would help
@@ -88,10 +89,10 @@ Career: Undergrad Student/Tech
 * Not interested in a career in food industry but would be a fun hobby on weekends to make a little more money
 They brought up an interesting thing about selling ingredients too, because like everyone will not use up all ingredients while cooking and it could go to waste. It would be cool to have a dedicated Georgia Tech only page for students to buy/sell food to ensure security (maybe use GT SSO verification).
 
-Age: 76
+**8. Age: 76
 Gender: F
 Ethnicity: Chinese
-Career: Retired
+Career: Retired**
 * Cooks every day, usually multiple times a day
 * Makes large batches of food and freezes most of it
 * Cooks only traditional Chinese food
@@ -103,5 +104,22 @@ Career: Retired
 * Wondered how we would account for food allergies
 * Not interested in a career in food industry but is interesting in doing it for extra money
 Brought up good points about being able to schedule requests ahead of time (maybe weekly) so the cook knows how much to make). Also mentioned who would be liable for allergies – maybe have a text box when checking out ask about allergies/additional food requests? Or, sellers can add tags to delimit if the food is vegan, vegetarian, nut-free, etc.
+
+**9. Age: 42
+Gender: M
+Ethnicity: White
+Career: High School Superintendent**
+Cooks occasionally for fun with wife
+Likes to cook American or Italian food
+Usually eats out (sometimes dine-in but most of the time to-go)
+Likes to have food delivered and would be nice to have delivery options on app (Doordash)
+Would like an app that has less fees
+There should be an auto-estimate-price if selling food
+Mentions lots of school lunch food is wasted every day and would be helpful to reduce some of that waste by selling it; typically lots of fruit wasted
+Lives in a rural area, would be interested in trying other people’s food but is concerned there might not be enough users in his town
+Is a little worried about security concerns of meeting people in-person
+Not interested in a career in food industry but would help schools reduce waste
+
+Mentioned application would be a good way to reduce the waste of school lunches but is concerned about security reasons regarding strangers entering school. Would like the option to have food delivered, especially if fees are a lot less (more profit for seller and delivery driver).
 
 
