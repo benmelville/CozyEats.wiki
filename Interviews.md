@@ -71,3 +71,37 @@ Woman in her 20s pursuing masters degree
 * likes to find recipes or food that requires little to no cooking experience
 * eats more home made food when at home and would like to eat more when at school
 * does not have the time to cook nice meals at school
+
+Age: 21
+Gender: M
+Ethnicity: White
+Career: Undergrad Student/Tech
+* Cooks a variety of foods/drinks
+* Cooks once a week
+* Does waste some food and would think selling it would help
+* Maybe sell ingredients that won’t be used too?
+* Is a little concerned about the security aspect of meeting with customer
+* A platform to sell food needs to be more convenient that tabling at Tech Green, for example
+* Would be interested in buying home-cooked meals made by others
+* If enough sellers are on the app, would prefer to buy from them instead of using DoorDash and other delivery services due to large delivery fees
+* Have a radius of sellers in the area (On campus, 5mi, 10 mi, etc)
+* Not interested in a career in food industry but would be a fun hobby on weekends to make a little more money
+They brought up an interesting thing about selling ingredients too, because like everyone will not use up all ingredients while cooking and it could go to waste. It would be cool to have a dedicated Georgia Tech only page for students to buy/sell food to ensure security (maybe use GT SSO verification).
+
+Age: 76
+Gender: F
+Ethnicity: Chinese
+Career: Retired
+* Cooks every day, usually multiple times a day
+* Makes large batches of food and freezes most of it
+* Cooks only traditional Chinese food
+* Likes to cook for family in a dine-in manner but wouldn’t want to have strangers in her house
+* Would prefer to have customer pick up food at a specified location near her home
+* Have scheduled orders/special requests so she can make larger batches of food in advanced
+* App must be user-friendly to use – is worried app will be too complicated for her to use
+* Has never used other food service apps before
+* Wondered how we would account for food allergies
+* Not interested in a career in food industry but is interesting in doing it for extra money
+Brought up good points about being able to schedule requests ahead of time (maybe weekly) so the cook knows how much to make). Also mentioned who would be liable for allergies – maybe have a text box when checking out ask about allergies/additional food requests? Or, sellers can add tags to delimit if the food is vegan, vegetarian, nut-free, etc.
+
+
