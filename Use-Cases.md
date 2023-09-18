@@ -67,4 +67,6 @@ _**Description:**_ The home cook will create a post highlighting an upcoming pos
 
 **_Flow:_**
 
+1. Create pictures of meals that the cook has created to be uploaded to the post.
+2. 
 
