@@ -63,8 +63,6 @@ The customer will log in to the app we would create, order a meal and after the 
 
 _**Actors**:_ Home Cook
 
-_**Description**_
-
-The home cook will create a post highlighting an upcoming post, adding pictures of the dishes going for sale.
+_**Description:**_ The home cook will create a post highlighting an upcoming post, adding pictures of the dishes going for sale.
 
 
