@@ -187,7 +187,7 @@ Mentioned application would be a good way to reduce the waste of school lunches 
 * Many online forums and chat groups exist to discuss these, how do we compete with them?
 * If there is a type of food very popular in an area, many small vendors may try to address that market which is great for tourists but not for locals. Mentions like barbeque in Austin and soul food in Atlanta.
 
-**Man in late 20s, DFW area**
+**12. Man in late 20s, DFW area**
 * Loves to eat out and get food from small-scale vendors as they are usually more passionate in their craft.
 * Always on the lookout for new things popping up near him and tries any new restaurant.
 * Says that there are many established online forums and networks that he trusts to explore places and such an app might face competition.
