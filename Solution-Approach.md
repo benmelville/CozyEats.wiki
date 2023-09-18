@@ -1,4 +1,4 @@
-#Sprint 1
+# Sprint 1
 
 ## Facebook Marketplace
 
@@ -24,4 +24,4 @@ To tackle the issue in the problem overview, another approach we are considering
 ### The Pros
 
 ***
-#Sprint 2
+# Sprint 2
