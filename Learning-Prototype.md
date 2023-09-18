@@ -25,3 +25,13 @@ In this approach, we are unsure of the driving factors of popularity of food ser
 ### Testing Approach
 
 To test the popularity of food service applications, we can download a select number of food service applications and draw comparisons as to what makes users select a certain application over others, as well as conclude what features are essential for this solution approach to be feasible. From these results, we can construct a prototype that implements the basic necessities and has unique defining features. After doing so, we can conduct user testing to further understand how the application can best suit the needs of the user. To figure out the levels of interest for this application, we can gather information from a selection of people and analyze the results so that we can customize the prototype accordingly.
+
+## Food Truck/Stand/Cart Approach
+
+### What We Do Not Know
+
+Since this solution is primarily determined around the existence of vendors willing to set up stalls and users who can travel to the location to pick up food, our learning prototypes would be determined around a location with many prospective users and vendors willing to set up a stall. Our main hypotheses are: If users install our application, then they would get better connected with small-scale vendors selling food they are interested in. If vendors use our application, then they get more customers and can advertise their existence easier. If a location owner wants to create an event, then our application can marginally reduce the effort required to attract any vendors.
+
+### Testing Approach
+
+Our first learning prototypes could be catered to students here, at Georgia Tech, since there is a large readily available market and the allure to get many vendors to set up stalls. Once we manage to get vendors to set up stalls, we will be able to run test runs on our app and see how much interest we are generating for the users. Running tests, we can check how much of a difference vendors see when the app is not being used vs after we start pushing students to use the app. Furthermore, since this is a place where any vendor can sell food, this would be a great platform for clubs or organizations at tech to advertise the food fundraisers they are running. Overall, we would get our biggest learning from vendor feedback and user analytics on the application. While a college environment may not be very indicative of a real every-day environment, it is a great place to test the footing of the overall idea and test the interest of a prospective market.
