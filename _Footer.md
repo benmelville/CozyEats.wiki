@@ -62,3 +62,14 @@ Female from Virginia 60 years old
 * Tailgating baskets for football games?
 * Wine for two (romantic dinner for two) desert and chocolate covered strawberries
 * Delivery to wherever you are. You could be anywhere for example walking in the park
+
+Woman in her 20s pursuing masters degree
+* does not cook frequently
+* would like to have homemade food if it was an option
+* would prefer to make quick-to-go meals that require little to no cooking such as a sandwich or a bagel
+* gets takeout from healthy places ( likes salad
+* would like to find ways to incorporate more of a balanced diet while not taking to long to cook the food
+* likes to bake cookies
+* likes to find recipes or food that requires little to no cooking experience
+* eats more home made food when at home and would like to eat more when at school
+* does not have the time to cook nice meals at school
