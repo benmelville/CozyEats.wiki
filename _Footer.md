@@ -1,3 +1,5 @@
+**Interviews**
+
 Middle Aged Woman, Northern Georgia
 * Is a seller herself
 * Sells food through word of mouth or stopping by neighborhoods and showing people the list of food she has
@@ -15,3 +17,29 @@ Man In Late 20’s, North Georgia
 * Mentions that he prefers prepared homemade food sometimes more due to the price difference between the two forms of food (notes that this does vary from person to person)
 * Mentions that he would like to see a community of some sort of people who cook and sell plates
 * Mentions that they are scattered and it is sometimes difficult to find people who are selling food at any moment in time due to lack of information
+
+Woman In Mid-40s, North Georgia
+* Is a stay-at-home mom
+* Says that she likes to prepare and sell food from time to time
+* Mentions that she is currently not planning to establish a career out of preparing and selling food
+* Mentions that she would like a platform that allows her to show off her creations while not dedicating herself to it
+* Mentions that she would like feedback from other people so that she can continue to grow and improve as a cook in her personal time
+* States that she wants to have a way to ensure to potential customers that she is a quality cook
+* Want to have a way to describe her food for those that are curious and for those that may have allergies or certain dislikes
+
+Male from North Carolina 58 years old
+Would the idea work for food that may go to waste and is instead sold to individuals?
+If people make food do they have to have a license to cook
+Grocery stores need to get rid of food by sell by date and is not necessarily bad and a lot of times it goes in the dump.
+College students are going to want their mom and dads cooking
+Could this be integrated with door dash
+Homecook meals students for students
+Would need to have a rating system to see how good the food is
+Would like to have a 5 star rating system
+Are food categorized example (Indian food, deserts, etc.)
+Are there FDA regulations about selling food and inspections related to food.
+How are the regulations around the service
+Have different options such as thai or Chinese
+Can you share a picture of the food to see what they are going to get?
+Must have ingredient list if people are going to have allergies
+Who can cook? Home cooks must be vetted before they are allowed to cook
