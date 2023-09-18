@@ -32,6 +32,12 @@ The customer will log in to the app we would create and search for meals that ap
 3.	The customer will then pay for the food and talk with the Home cook as to how they will get the food (delivery or pickup)
 4.	Customer enjoys the food and the home cook receives payment
 
+
+
+***
+
+
+
 ### Customer reviews Home cooked food
 
 ***Actors:***
@@ -47,5 +53,10 @@ The customer will log in to the app we would create, order a meal and after the 
 3.	Order food through Facebook Marketplace.
 4.	Eat food.
 5.	Write a review of the experience through the app.
+
+
+***
+
+
 
 
