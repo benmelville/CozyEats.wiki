@@ -20,7 +20,7 @@ The Home cook will post a meal on Facebook Marketplace which will be pulled into
 
 ### Customer looking for meals
 
-***Actors:***Customer 
+***Actors:*** Customer 
 
 ***Description:***
 The customer will log in to the app we would create and search for meals that appeal to his taste. He then would be directed to Facebook Marketplace link and order the food.
