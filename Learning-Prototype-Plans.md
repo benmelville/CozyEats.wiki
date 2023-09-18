@@ -5,7 +5,7 @@
 * User Interface for buyers to see all sellers
 * Transaction functionality
 
-Feedback:
+## Feedback:
 * See who’s interested
 * Ask for functionality criticism
 * Address safety and health concerns
