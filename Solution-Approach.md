@@ -14,6 +14,10 @@ The benefiting factors of such an application is that it will create a platform 
 
 Potential limitations of creating such an application is that there exists an underlying worry of trust from cooks in the platform, as it may be difficult to verify that the cooks on the platform all have the ability to create safe, edible content. Additionally, there could be concerns of privacy as the application needs to know the location of the cook to some extent to display them to the user. Another limitation of the success of the application would be the amount of home cooks and users in any given area, as a small user base and small pool of cooks to choose form would not be ideal for growth for both the cook and the platform.
 
+### Differentiating Factors
+
+This solution is distinct from any other solution in that it focuses on the field of home cooks as opposed to establishments. This solution can serve as a stepping stone to other ventures such as restaurants or the creation of business dedicated to edible items.
+
 ## Facebook Marketplace
 
 
