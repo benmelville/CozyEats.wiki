@@ -16,3 +16,12 @@ For testing the connectivity to Facebook developer API, we could create an accou
 
 
 The most important thing we need to learn before continuing with the solution is to see if it is possible for us to connect to the Facebook Marketplace API. If we are not able to do so then we would need to pivot to a different solution approach as the whole idea with this approach is to use home cooks already existing network and allow them to post about their food items. 
+
+## New Digital Platform
+
+### What We Do Not Know
+In this approach, we are unsure of the driving factors of popularity of food service applications and what defining features such applications have that keep users on the application. We are also unsure of the interest there is in an application that highlights this sector of cooks and just how sustainable the proposed solution will be to satisfy this need.
+
+### Testing Approach
+
+To test the popularity of food service applications, we can download a select number of food service applications and draw comparisons as to what makes users select a certain application over others, as well as conclude what features are essential for this solution approach to be feasible. From these results, we can construct a prototype that implements the basic necessities and has unique defining features. After doing so, we can conduct user testing to further understand how the application can best suit the needs of the user. To figure out the levels of interest for this application, we can gather information from a selection of people and analyze the results so that we can customize the prototype accordingly.
