@@ -1,0 +1,50 @@
+# Sprint 1
+
+## Facebook Marketplace Solution Approach
+
+### Home cook posting a meal
+
+***Actors:*** Home cook
+
+***Description:***
+The Home cook will post a meal on Facebook Marketplace which will be pulled into the app via Facebook’s API.
+
+***Flow:***
+1.	Create a meal that will be sold.
+2.	Log in to Facebook Marketplace.
+3.	Take a picture of the meal.
+4.	Upload a picture and write a description of the meal.
+5.	Post the meal on Facebook Marketplace.
+6.	Wait for notification of someone purchasing the meal.
+
+
+### Customer looking for meals
+
+***Actors:***Customer 
+
+***Description:***
+The customer will log in to the app we would create and search for meals that appeal to his taste. He then would be directed to Facebook Marketplace link and order the food.
+
+***Flow:***
+1.	Log into app to view different meals available.
+2.	Once a meal is found that the customer would like to purchase, they click the link which will direct them to the Facebook Marketplace listing
+3.	The customer will then pay for the food and talk with the Home cook as to how they will get the food (delivery or pickup)
+4.	Customer enjoys the food and the home cook receives payment
+
+### Customer reviews Home cooked food
+
+***Actors:***
+* Customer
+* Home cook
+
+***Description:***
+The customer will log in to the app we would create, order a meal and after the meal they would be able to review it on our application.
+
+***Flow:***
+1.	Log in to the application.
+2.	Search for food which one would like to purchase.
+3.	Order food through Facebook Marketplace.
+4.	Eat food.
+5.	Write a review of the experience through the app.
+
+
