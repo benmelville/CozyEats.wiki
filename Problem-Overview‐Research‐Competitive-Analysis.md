@@ -33,4 +33,6 @@
 * Users can only sell one item once (not intended for food)
 
 # Sprint 2
-# Sprint 2
+# Sprint 3
+# Sprint 4
+# Sprint 5
