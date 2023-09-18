@@ -106,3 +106,52 @@ _**Description:**_ The home cook will update their schedule to reflect changes i
 6. Specify any changes in hours.
 7. Review the updated schedule.
 8. Select the update button.
+
+## Food Truck/Stand/Cart Approach
+
+### User logging in to explore options
+
+_**Actors:**_ User
+
+_**Description:**_ The list of all possible actions a user on the platform can do.
+
+**_Flow:_**
+
+1. The user logs in to the application and enters their approximate location. 
+2. The user is provided with a list of all the surrounding vendors.
+3. The user can filter the list of all locations based on preferences and cuisines.
+4. The user can shortlist which places they want to visit and check their menus. 
+5. The user can contact the stall directly if they have any concerns or special requests.
+6. The user can also use the app to look for opportunities to visit such events with a group.
+7. The user can look for any events planning on occurring in the future and the suppliers present there.
+
+### Vendor putting their application on the platform for users to see
+
+_**Actors:**_ Vendor
+
+_**Description:**_ Vendor setting up their restaurant cart/truck/stall for the users and the details they can provide
+
+**_Flow:_**
+
+1. The supplier who has set up a stall or a truck can create an account and announce that they have set up a location. 
+2. The supplier will be able to publish their menu on the application.
+3. The supplier will be able to participate in any events taking place in the area.
+4. The supplier will be able to set details about themselves so that they can address users with specific preferences. 
+5. The supplier can push their restaurant on the app through some form of ranked method.
+6. The supplier can set a schedule with locations to ensure that users can plan to visit them when they are free. 
+7. The supplier can provide contact information to receive any requests or queries from their users.
+
+### Location/open space owners putting their location on the app to host an event
+
+_**Actors:**_ Location Owner
+
+_**Description:**_ Flow of a location owner putting their event on the app and the details they can provide
+
+**_Flow:_**
+
+1. They will be able to push their location on the app for suppliers to register.
+2. The owner will be able to get an RSVP of all the interested vendors. 
+3. If it is a public area, the government officials involved can cater certain events to specific groups.
+4. Companies or universities with free space can set up their location for their employees/students.
+5. A location owner can share location information, and the rules and regulations of the location.
+6. A location owner can place preferences on vendors if they want to cater to a certain market.
