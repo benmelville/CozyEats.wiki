@@ -3,7 +3,7 @@
 ## Facebook Marketplace
 
 
-### What we do not know
+### What We Do Not Know
 For this approach, we are unsure of how posting food on Facebook Marketplace will fare. In general Facebook Marketplace is for users who would like to sell physical products one time.  Some examples of items posted on Facebook Marketplace include cars, apparel, electronics, instruments, office supplies, etc. Food is sold multiple times to many different customers. We are unsure of how tedious it will be to remake a post after every food item is sold by the creator. 
 
 We are also unsure of how easy it will be to get a Facebook developer account to connect to the Facebook Marketplace API. If we cannot connect to the Facebook API, then this solution is practically a non-starter.
