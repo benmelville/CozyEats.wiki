@@ -68,5 +68,41 @@ _**Description:**_ The home cook will create a post highlighting an upcoming pos
 **_Flow:_**
 
 1. Create pictures of meals that the cook has created to be uploaded to the post.
-2. 
+2. Log in into the platform.
+3. Go to the user section.
+4. Select the "create post" option.
+5. Type out the necessary information for the upcoming sale.
+6. Select the "add photos" option.
+7. Select the necessary photos.
+8. Publish the post.
 
+### User filtering nearby cooks
+
+_**Actors**:_ User
+
+_**Description:**_ The user will filter out nearby cooks in the area by selecting specific categories that the user wants to explore.
+
+**_Flow:_**
+
+1. Log in into the platform.
+2. Go to the home page.
+4. Type into the search bar any relevant keyword and submit.
+5. Select the "filter by" option.
+6. Select the desired tags.
+7. Select the apply button and refresh the page.
+
+### Home cook updating cooking schedule
+
+_**Actors**:_ Home Cook
+
+_**Description:**_ The home cook will update their schedule to reflect changes in the days they sell food.
+
+**_Flow:_**
+
+1. Log in into the platform.
+2. Go to the user section.
+4. Select the "edit schedule" option.
+5. Select/deselect the necessary days.
+6. Specify any changes in hours.
+7. Review the updated schedule.
+8. Select the update button.
